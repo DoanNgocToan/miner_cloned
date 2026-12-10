@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTorch checkpoints and models
+*.pt
+*.pth
+*.ckpt
+
+# Training outputs
+train/*/
+!train/.gitkeep
+
+# data
+*.tsv
+
+# Logs
+*.log
+runs/
+log/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# phase2 ensemble results
+phase2/ensemble_results/final_infer/
+phase2/ensemble_results/universal_demo_infer/
+
+checkpoint/

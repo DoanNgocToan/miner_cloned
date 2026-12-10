@@ -1,0 +1,51 @@
+# Common args
+--model_name Miner
+--pretrained_tokenizer distilroberta-base
+--user2id_path data/user2id.json
+--category2id_path data/category2id.json
+--max_title_length 20
+--max_sapo_length 64
+--his_length 50
+--seed 36
+--metrics auc mrr ndcg@5 ndcg@10
+
+# Data args
+--data_name MIND
+--train_behaviors_path data/MINDlarge_train/MINDlarge_train/behaviors.tsv
+--train_news_path data/MINDlarge_train/MINDlarge_train/news.tsv
+--eval_behaviors_path data/valid/behaviors.tsv
+--eval_news_path data/valid/news.tsv
+
+# Model args
+--pretrained_embedding distilroberta-base
+--apply_reduce_dim
+--word_embed_dim 256
+--category_embed_dim 300
+--combine_type linear
+--num_context_codes 32
+--context_code_dim 200
+--score_type weighted
+--dropout 0.2
+
+# Train args
+--npratio 4
+--train_batch_size 12
+--eval_batch_size 256
+--resume_from_checkpoint checkpoint/no_sapo/bestAucModel.pt
+--dataloader_drop_last
+--dataloader_num_workers 4
+--dataloader_pin_memory
+--fp16
+--fast_eval
+--gradient_accumulation_steps 32
+--num_train_epochs 3
+--learning_rate 5e-5
+--warmup_ratio 0.05
+--max_grad_norm 0.8
+--weight_decay 0.01
+--logging_steps 200
+--evaluation_info metrics
+--eval_steps 10000
+--save_steps 300
+--lr_scheduler_type cosine
+--use_multi_gpu

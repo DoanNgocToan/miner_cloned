@@ -1,0 +1,125 @@
+{
+  "method": "StackingLightGBM",
+  "n_folds": 10,
+  "sampling_rate": 10,
+  "oof_auc": 0.6904356461165302,
+  "lgb_params": {
+    "objective": "lambdarank",
+    "metric": "ndcg",
+    "ndcg_at": [
+      5,
+      10
+    ],
+    "learning_rate": 0.1,
+    "feature_fraction": 0.8,
+    "bagging_fraction": 0.8,
+    "bagging_freq": 1,
+    "max_bin": 1024,
+    "verbose": -1,
+    "seed": 42
+  },
+  "fold_metrics": [
+    {
+      "fold": 1,
+      "best_iteration": 14,
+      "best_score": {
+        "valid_0": {
+          "ndcg@5": 0.3724358970792171,
+          "ndcg@10": 0.4331533864166727
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "best_iteration": 8,
+      "best_score": {
+        "valid_0": {
+          "ndcg@5": 0.3627249702441623,
+          "ndcg@10": 0.42813904019674237
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "best_iteration": 2,
+      "best_score": {
+        "valid_0": {
+          "ndcg@5": 0.3784768480129965,
+          "ndcg@10": 0.4338105317759969
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "best_iteration": 4,
+      "best_score": {
+        "valid_0": {
+          "ndcg@5": 0.3867966037709259,
+          "ndcg@10": 0.4434155945934451
+        }
+      }
+    },
+    {
+      "fold": 5,
+      "best_iteration": 41,
+      "best_score": {
+        "valid_0": {
+          "ndcg@5": 0.35817801192877013,
+          "ndcg@10": 0.4268898550335396
+        }
+      }
+    },
+    {
+      "fold": 6,
+      "best_iteration": 4,
+      "best_score": {
+        "valid_0": {
+          "ndcg@5": 0.37537551324967966,
+          "ndcg@10": 0.4370102634941129
+        }
+      }
+    },
+    {
+      "fold": 7,
+      "best_iteration": 5,
+      "best_score": {
+        "valid_0": {
+          "ndcg@5": 0.3647244868958633,
+          "ndcg@10": 0.42621860203714634
+        }
+      }
+    },
+    {
+      "fold": 8,
+      "best_iteration": 53,
+      "best_score": {
+        "valid_0": {
+          "ndcg@5": 0.36778362405717274,
+          "ndcg@10": 0.4335954062731454
+        }
+      }
+    },
+    {
+      "fold": 9,
+      "best_iteration": 9,
+      "best_score": {
+        "valid_0": {
+          "ndcg@5": 0.3637441293448403,
+          "ndcg@10": 0.4262601547894964
+        }
+      }
+    },
+    {
+      "fold": 10,
+      "best_iteration": 8,
+      "best_score": {
+        "valid_0": {
+          "ndcg@5": 0.3927804823109091,
+          "ndcg@10": 0.4557673062230069
+        }
+      }
+    }
+  ],
+  "num_features": 51,
+  "timestamp": "2026-01-08T22:04:53.317643"
+}
